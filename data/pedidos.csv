@@ -1,0 +1,18 @@
+pedido,cliente,codigo,cantidad_pedida,cantidad_entregada,fecha_prometida,fecha_entrega
+PV-101,Cliente 1 (ficticio),P001,35,35,2026-10-08,2026-10-08
+PV-102,Cliente 2 (ficticio),P003,60,60,2026-10-10,2026-10-10
+PV-103,Cliente 3 (ficticio),P005,40,40,2026-10-14,2026-10-15
+PV-104,Cliente 1 (ficticio),P002,30,30,2026-10-20,2026-10-20
+PV-105,Cliente 4 (ficticio),P004,50,45,2026-10-28,2026-10-28
+PV-106,Cliente 2 (ficticio),P001,40,40,2026-11-03,2026-11-03
+PV-107,Cliente 5 (ficticio),P005,35,35,2026-11-10,2026-11-10
+PV-108,Cliente 3 (ficticio),P003,90,90,2026-11-12,2026-11-14
+PV-109,Cliente 1 (ficticio),P002,25,25,2026-11-18,2026-11-18
+PV-110,Cliente 4 (ficticio),P001,30,30,2026-11-22,2026-11-22
+PV-111,Cliente 5 (ficticio),P004,20,20,2026-11-25,2026-11-25
+PV-112,Cliente 2 (ficticio),P003,85,85,2026-12-04,2026-12-04
+PV-113,Cliente 3 (ficticio),P002,20,15,2026-12-07,2026-12-07
+PV-114,Cliente 1 (ficticio),P005,50,50,2026-12-09,2026-12-09
+PV-115,Cliente 4 (ficticio),P001,45,45,2026-12-12,2026-12-12
+PV-116,Cliente 5 (ficticio),P004,10,10,2026-12-15,2026-12-15
+PV-117,Cliente 2 (ficticio),P003,40,40,2026-12-17,2026-12-17

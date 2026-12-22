@@ -1,0 +1,6 @@
+codigo,producto,unidad,stock_minimo,costo_unitario_soles
+P001,Bolsa de polietileno 30x40 cm,millar,40,320.00
+P002,Bolsa de polietileno 50x70 cm,millar,25,450.00
+P003,Saco de polipropileno 50 kg,ciento,60,205.00
+P004,Saco para arena 40x60 cm,ciento,30,150.00
+P005,Rollo de film stretch 18 pulgadas,rollo,50,95.00

@@ -1,0 +1,4 @@
+orden_compra,codigo,proveedor,pais_origen,incoterm,cantidad,valor_mercancia_usd,flete_usd,seguro_usd,ad_valorem_pct,gastos_locales_usd,fecha_orden,fecha_llegada
+OC-2026-011,P003,Proveedor A (ficticio),China,FOB,150,6200,1100,60,6,450,2026-09-15,2026-11-06
+OC-2026-012,P005,Proveedor B (ficticio),Colombia,CFR,60,1300,0,25,0,180,2026-10-20,2026-11-27
+OC-2026-013,P001,Proveedor C (ficticio),China,CIF,100,7800,0,0,6,520,2026-10-01,2026-12-02

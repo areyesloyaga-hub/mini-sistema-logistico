@@ -1,0 +1,27 @@
+fecha,codigo,tipo,cantidad,referencia
+2026-10-01,P001,entrada,150,Stock inicial
+2026-10-01,P002,entrada,80,Stock inicial
+2026-10-01,P003,entrada,200,Stock inicial
+2026-10-01,P004,entrada,90,Stock inicial
+2026-10-01,P005,entrada,120,Stock inicial
+2026-10-08,P001,salida,35,Pedido PV-101
+2026-10-10,P003,salida,60,Pedido PV-102
+2026-10-15,P005,salida,40,Pedido PV-103
+2026-10-20,P002,salida,30,Pedido PV-104
+2026-10-28,P004,salida,45,Pedido PV-105
+2026-11-03,P001,salida,40,Pedido PV-106
+2026-11-06,P003,entrada,150,Importacion OC-2026-011
+2026-11-10,P005,salida,35,Pedido PV-107
+2026-11-14,P003,salida,90,Pedido PV-108
+2026-11-18,P002,salida,25,Pedido PV-109
+2026-11-22,P001,salida,30,Pedido PV-110
+2026-11-25,P004,salida,20,Pedido PV-111
+2026-11-27,P005,entrada,60,Importacion OC-2026-012
+2026-12-02,P001,entrada,100,Importacion OC-2026-013
+2026-12-04,P003,salida,85,Pedido PV-112
+2026-12-07,P002,salida,15,Pedido PV-113
+2026-12-09,P005,salida,50,Pedido PV-114
+2026-12-12,P001,salida,45,Pedido PV-115
+2026-12-15,P004,salida,10,Pedido PV-116
+2026-12-17,P003,salida,40,Pedido PV-117
+2026-12-18,P001,salida,2,Merma por rotura
